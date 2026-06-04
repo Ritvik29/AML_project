@@ -1,0 +1,15 @@
+# Dataset (too large for GitHub — download from Kaggle)
+Data/
+
+# Virtual environment
+gnn_env/
+
+# macOS
+.DS_Store
+
+# Claude Code internals
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
